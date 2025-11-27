@@ -1,0 +1,19 @@
+let time = 5; // change this number to test different countdowns
+
+console.log("Countdown Started!");
+
+const countdown = setInterval(() => {
+    console.log(time);
+    time--;
+
+    if (time < 0) {
+        clearInterval(countdown);
+        console.log("Countdown Complete!");
+    }
+}, 1000);
+
+// Stop logic after 3 seconds (example)
+setTimeout(() => {
+    clearInterval(countdown);
+    console.log("Countdown Stopped Automatically!");
+}, 3000);
